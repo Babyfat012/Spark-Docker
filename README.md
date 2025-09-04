@@ -59,3 +59,13 @@ Các lệnh thường dùng để thao tác với Spark trong Docker.
 ### 5. `Spark UI`
 Truy cập: [localhost](http://localhost:8081)
  để xem trạng thái cluster và job.
+
+ ## 🔹 Chạy Spark với Docker
+### 1. docker ps
+- Xem các container đang mở
+![docker-ps](docker-ps.png)
+### 2. docker exec -it [id] bash && spark-shell
+- Truy cập vào Spark master và chạy Spark với Scala
+![spark-master](spark-master.png)
+### 3. Xử lý dữ liệu với Spark
+![spark-df](spark-df.png)
