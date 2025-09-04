@@ -42,6 +42,10 @@ Ví dụ: xử lý file `players.csv`
   ```yaml
   ./docker_image/spark/conf/spark-defaults.conf:/opt/bitnami/spark/conf/spark-defaults.conf
   ```
+- Ngoài ra, môi trường local và môi trường container trên Docker là hai môi trường khác nhau, nên cần mount dữ liệu từ local vào container để Spark có thể tìm thấy
+ ``` yaml
+    ./data:/opt/spark
+ ```
 
 ### 2. `Dockerfile`
 File định nghĩa image cho **spark-master**.
