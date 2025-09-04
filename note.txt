@@ -1,0 +1,4 @@
+-- Liệt kê các container đang chạy
+docker ps
+-- Truy cập vào 1 container 
+docker exec -it [id] bash
